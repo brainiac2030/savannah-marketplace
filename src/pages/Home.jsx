@@ -22,7 +22,7 @@ export default function Home() {
 
       <div className="mt-16 grid md:grid-cols-3 gap-6 text-left">
         <div className="bg-white p-6 rounded border">
-          <h3 className="font-bold text-lg mb-2">☕ Premium Quality</h3>
+          <h3 className="font-bold text-lg mb-2">Premium Quality</h3>
           <p className="text-gray-600">Hand-picked, carefully processed coffee and tea from Kenya's best growing regions.</p>
         </div>
         <div className="bg-white p-6 rounded border">

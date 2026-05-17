@@ -1,7 +1,7 @@
 {
   "products": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Murima AA Coffee",
       "category": "Coffee",
       "origin": "Mount Kenya",
@@ -10,7 +10,7 @@
       "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Kericho Black Tea",
       "category": "Tea",
       "origin": "Kericho",
@@ -19,7 +19,7 @@
       "image": "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=400&h=300&fit=crop"
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Nyeri Peaberry Coffee",
       "category": "Coffee",
       "origin": "Nyeri",
@@ -28,7 +28,7 @@
       "image": "https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?w=400&h=300&fit=crop"
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Rift Valley Purple Tea",
       "category": "Tea",
       "origin": "Rift Valley",
@@ -37,13 +37,23 @@
       "image": "https://images.unsplash.com/photo-1563911302283-d2bc129e7c1f?w=400&h=300&fit=crop"
     },
     {
-      "id": 5,
+      "id": "5",
       "name": "Kiambu Arabica Coffee",
       "category": "Coffee",
       "origin": "Kiambu",
       "description": "Balanced medium roast with floral and caramel notes.",
       "price": 780,
       "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=300&fit=crop"
+    },
+    {
+      "name": "kirinyaga tea",
+      "category": "Tea",
+      "origin": "mwea",
+      "description": "just normal coffe",
+      "price": 10000,
+      "image": "https://www.pinterest.com/pin/75505731280451603/",
+      "id": "CCIrX7IAxuU"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
