@@ -10,7 +10,7 @@ export default function Navbar() {
     <nav className="bg-darkBrown text-white p-4">
       <div className="container mx-auto flex justify-between items-center">
         <Link to="/" className="text-xl font-bold">
-          ☕ Savannah Marketplace
+          Savannah Marketplace
         </Link>
         <div className="space-x-6">
           <Link 
