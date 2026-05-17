@@ -7,7 +7,7 @@ import Admin from './pages/Admin'
 
 function App() {
   return (
-    <BrowserRouter>
+    
       <div className="min-h-screen flex flex-col">
         <Navbar />
         <main className="flex-grow container mx-auto px-4 py-6">
@@ -18,7 +18,7 @@ function App() {
           </Routes>
         </main>
       </div>
-    </BrowserRouter>
+    
   )
 }
 
