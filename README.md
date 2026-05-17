@@ -1,16 +1,19 @@
-# React + Vite
+#Savannah Marketplace
+A React-based e-commerce application for Kenyan coffee and tea products.
+Project Overview
+This project was built as part of a React course summative assessment. It demonstrates understanding of React hooks, client-side routing, CRUD operations, and basic testing.
+Tech Stack
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+    React 18 with Vite
+    React Router v6 for navigation
+    Tailwind CSS for styling
+    json-server for backend simulation
+    Vitest for testing
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+    Home page with brand introduction and call-to-action
+    Shop page with product listing, search, and category filtering
+    Admin portal for adding, editing, and deleting products
+    Responsive design that works on mobile and desktop
+    Form validation for product management
