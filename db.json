@@ -1,0 +1,49 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Murima AA Coffee",
+      "category": "Coffee",
+      "origin": "Mount Kenya",
+      "description": "Kenya's most famous coffee.",
+      "price": 850,
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Kericho Black Tea",
+      "category": "Tea",
+      "origin": "Kericho",
+      "description": "Rich, black tea grown in the highlands.",
+      "price": 450,
+      "image": "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Nyeri Peaberry Coffee",
+      "category": "Coffee",
+      "origin": "Nyeri",
+      "description": "Smooth beans with chocolate best all round from the mountain.",
+      "price": 950,
+      "image": "https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Rift Valley Purple Tea",
+      "category": "Tea",
+      "origin": "Rift Valley",
+      "description": "Rare purple tea with sweet flavor.",
+      "price": 650,
+      "image": "https://images.unsplash.com/photo-1563911302283-d2bc129e7c1f?w=400&h=300&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "Kiambu Arabica Coffee",
+      "category": "Coffee",
+      "origin": "Kiambu",
+      "description": "Balanced medium roast with floral and caramel notes.",
+      "price": 780,
+      "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=300&fit=crop"
+    }
+  ]
+}
